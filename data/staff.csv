@@ -1,0 +1,11 @@
+staff_id,name,role,shift,available,skills
+S01,Arun,picker,morning,yes,picking;packing
+S02,Divya,picker,morning,yes,picking
+S03,Rahul,packer,morning,no,packing
+S04,Sneha,picker,evening,yes,picking;forklift
+S05,Vishnu,driver,morning,yes,driving
+S06,Anjali,packer,evening,yes,packing;picking
+S07,Faisal,driver,morning,no,driving
+S08,Meera,supervisor,morning,yes,picking;packing;forklift
+S09,Joseph,picker,evening,yes,picking
+S10,Nikhil,driver,evening,yes,driving;forklift

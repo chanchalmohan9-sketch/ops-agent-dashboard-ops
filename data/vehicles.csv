@@ -1,0 +1,6 @@
+vehicle_id,type,capacity_kg,odometer_km,last_service_km,service_interval_km,insurance_expiry,fitness_expiry,status,open_issue
+KL07-AB-1101,van,400,48210,40500,8000,2027-03-15,2027-08-01,active,
+KL07-AB-1102,van,400,61950,54200,8000,2026-12-20,2027-05-10,active,Brake noise reported
+KL07-CD-2201,mini-truck,1000,90300,88000,10000,2027-06-30,2026-12-10,active,
+KL07-CD-2202,mini-truck,1000,72400,63100,10000,2027-01-31,2027-09-09,workshop,Clutch replacement
+KL07-EF-3301,bike,30,15200,12000,3000,2027-02-02,2028-01-01,active,

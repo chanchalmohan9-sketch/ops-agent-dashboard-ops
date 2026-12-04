@@ -1,0 +1,13 @@
+order_id,customer,lat,lon,weight_kg,window
+ORD-101,Edappally Store,10.0261,76.3125,40,AM
+ORD-102,Kakkanad Office,10.0159,76.3419,25,AM
+ORD-103,Vyttila Hub,9.9675,76.3209,60,PM
+ORD-104,Fort Kochi Cafe,9.9658,76.2421,15,PM
+ORD-105,Aluva Retail,10.1076,76.3516,80,AM
+ORD-106,Kalamassery Plant,10.0548,76.3233,120,AM
+ORD-107,Thrippunithura Shop,9.9447,76.3489,35,PM
+ORD-108,Marine Drive Mall,9.9816,76.2770,55,PM
+ORD-109,Palarivattom Clinic,10.0053,76.3054,20,AM
+ORD-110,Angamaly Depot,10.1960,76.3860,150,AM
+ORD-111,Panampilly Nagar,9.9617,76.2950,30,PM
+ORD-112,Infopark Kiosk,10.0110,76.3640,18,AM

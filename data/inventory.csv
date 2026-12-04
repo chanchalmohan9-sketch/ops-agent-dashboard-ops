@@ -1,0 +1,11 @@
+sku,name,on_hand,avg_daily_demand,demand_std,lead_time_days,unit_cost,order_cost,picks_last_30d
+SKU-001,Phone case,42,18,5,4,120,500,540
+SKU-002,USB-C cable,50,25,6,5,90,500,760
+SKU-003,Wireless earbuds,15,6,2,7,1800,800,170
+SKU-004,Laptop stand,60,3,1,10,1500,800,85
+SKU-005,Screen protector,95,30,8,3,60,400,910
+SKU-006,Power bank,22,9,3,6,1400,800,260
+SKU-007,Smart watch strap,140,4,2,8,250,400,110
+SKU-008,Bluetooth speaker,8,5,2,9,2200,900,140
+SKU-009,Keyboard,35,2,1,12,1700,900,55
+SKU-010,Mouse pad,200,7,2,5,150,400,190
